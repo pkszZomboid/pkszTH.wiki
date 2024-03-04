@@ -6,5 +6,7 @@ There are some things that I haven't gotten permission from the mod creator yet.
 (We will obtain permission one by one and delete it if the publication is refused)<br>
 
 ***
-**in preparation**
-**sorry**
+**in preparation**<br>
+**so sorry**<br>
+<br>
+_**coming soon**_<br>
