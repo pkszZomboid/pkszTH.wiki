@@ -19,3 +19,10 @@ Please let me know if you have any questions<br>
 
 きちんと読み直していないので、説明が足りていない部分もあるかもしれません。<br>
 意味不明なところがありましたらお知らせください<br>
+
+
+***
+
+https://discord.gg/UxrHPCmM4V (discord)<br>
+https://steamcommunity.com/sharedfiles/filedetails/?id=3164318897 (steamworkshop)<br>
+https://store.steampowered.com/app/108600/Project_Zomboid/ (steam store)<br>
