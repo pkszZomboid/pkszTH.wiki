@@ -7,6 +7,8 @@
 * [Add-Tips](https://github.com/pkszZomboid/pkszTH/wiki/4_EN_Other_tips)
 * [Sample files](https://github.com/pkszZomboid/pkszTH/wiki/5_sample_event_file)
 
+I haven't reread it properly, so there may be some parts that aren't explained properly.<br>
+Please let me know if you have any questions<br>
 ***
 
 -> 日本語<br>
@@ -14,3 +16,6 @@
 * [ファイルの説明](https://github.com/pkszZomboid/pkszTH/wiki/3_JP_File_Detail)
 * [その他Tips](https://github.com/pkszZomboid/pkszTH/wiki/4_JP_Other_tips)
 * [サンプルファイル](https://github.com/pkszZomboid/pkszTH/wiki/5_sample_event_file)
+
+きちんと読み直していないので、説明が足りていない部分もあるかもしれません。<br>
+意味不明なところがありましたらお知らせください<br>
