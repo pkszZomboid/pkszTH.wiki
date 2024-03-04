@@ -31,7 +31,7 @@ pkszTHv202403<br>
 * **_eventMod.txt**<br>
 読み込むイベントグループに関する設定をします<br>
 MOD用のイベントパターンファイルもここで設定することで読み込まれるようになります<br>
-[-> _eventMod.txt](https://github.com/pkszZomboid/pkszTH/wiki/3_JP_File_Detail#xxx_zedoutfitgrptxt)
+[-> _eventMod.txt](https://github.com/pkszZomboid/pkszTH/wiki/3_JP_File_Detail#_eventmodtxt)
 
 * **_history.txt**<br>
 発生したイベント履歴が記録されます<br>
