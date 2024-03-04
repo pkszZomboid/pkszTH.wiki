@@ -208,5 +208,47 @@ CDが一致するセットグループの中から１セットがランダムで
 銃と対応するマガジンと弾薬などで利用します<br>
 〇〇ケーキと題して、その材料を設定するのも良いかもしれません<br>
 
+> `loadOutRandomGPCD = MilitaryMix`<br>
+> `Base.AssaultRifle = 1;Base.556Box = 2;Base.556Clip = 2`<br>
+> `Base.AssaultRifle2 = 1;Base.308Box = 2;Base.M14Clip = 2`<br>
+> `Base.Pistol = 1;Base.Bullets9mmBox = 2;Base.Base.9mmClip = 2`<br>
+> `Base.Pistol2 = 1;Base.Bullets45Box = 2;Base.45Clip = 2`<br>
 
+* **loadOutRandomGPCD = [ユニークなセットグループCD]**
+ユニークなセットグループCDを設定します
+グループに登録されたセットアイテムの中から１つが選ばれてバッグに入ります
+
+* **[itemID] = 数量;[itemID] = 数量;[itemID] = 数量;...**
+セットは、セミコロンで区切ります
+以下の例でM-16とマガジン、弾薬のセットが設定され、セットでスポーンします
+Base.AssaultRifle = 1;Base.556Box = 2;Base.556Clip = 2
+
+<br><br>
+## [xxx]_zedOutfitGrp.txt
+スポーンさせるゾンビアウトフィットグループを設定します<br>
+リーダーゾンビ１体とHordeDensityで設定した複数体のゾンビの種類が決定されます<br>
+
+> `outfitGrpCD = Mix`
+> `Student = 50`
+> `Young = 50`
+> `DressLong = 100`
+> `DressNormal = 100`
+> `DressShort = 100`
+> `Priest = 0`
+
+* **outfitGrpCD = [アウトフィットグループCD]<br>
+ユニークなアウトフィットグループCDを設定します<br>
+[outfitID] = [femaleChance]<br>
+outfitID について、ここで詳しく解説することは避けさせてください<br>
+デバッグモードなどで、HordSpawnを選択したときにプルダウンで表示されるものと同じです<br>
+Noneに設定すると、マルチ環境ではその場にあったゾンビが自動でスポーンします<br>
+(シングルプレイでは、Noneでスポーンさせると下着ゾンビになってしまうので、MOD内でMixに強制しています)<br>
+<br>
+femaleChance についても詳しい解説は省きます。<br>
+0に近づけると男性ゾンビ、100に近づけると女性ゾンビの割合が多くなります<br>
+女性しかいないゾンビを50にすると、指定した数の半数しかスポーンしなくなります<br>
+<br>
+リーダーゾンビに設定されているCDは、グループの中からどれか１種<br>
+座標に設定されているCDは、HordeDensityで設定した複数体のゾンビがグループの中から毎回ランダムで選ばれて出現します<br>
+<br>
 
