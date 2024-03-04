@@ -1,5 +1,16 @@
 ## Customization document
 ![](http://www.fmfc.jp/zomboid/pkszTH/main.jpg)
 
--> 日本語<br>
 -> English<br>
+* [StartUp](https://github.com/pkszZomboid/pkszTH/wiki/2_EN_StartUp)
+* [File description](https://github.com/pkszZomboid/pkszTH/wiki/3_EN_File_Detail)
+* [Add-Tips](https://github.com/pkszZomboid/pkszTH/wiki/4_EN_Other_tips)
+* [Sample files](https://github.com/pkszZomboid/pkszTH/wiki/5_sample_event_file)
+
+***
+
+-> 日本語<br>
+* [はじめに](https://github.com/pkszZomboid/pkszTH/wiki/2_JP_StartUp)
+* [ファイルの説明](https://github.com/pkszZomboid/pkszTH/wiki/3_JP_File_Detail)
+* [その他Tips](https://github.com/pkszZomboid/pkszTH/wiki/4_JP_Other_tips)
+* [サンプルファイル](https://github.com/pkszZomboid/pkszTH/wiki/5_sample_event_file)
