@@ -24,7 +24,7 @@
 
 <br>
 
-### 記述サンプル
+#### 記述サンプル
 > `--`<br>
 > `vanilla/vanilla`<br>
 > `pkszTH/pkszTH`<br>
