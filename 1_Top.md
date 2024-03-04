@@ -1,5 +1,6 @@
-## Customization document
-![](http://www.fmfc.jp/zomboid/pkszTH/main.jpg)
+# One Image, Everything get you !?
+
+![](http://www.fmfc.jp/zomboid/pkszTH/oneImage.png)
 
 -> English<br>
 * [StartUp](https://github.com/pkszZomboid/pkszTH/wiki/2_EN_StartUp)
