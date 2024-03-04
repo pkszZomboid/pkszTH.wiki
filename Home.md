@@ -2,6 +2,7 @@
 ![](http://www.fmfc.jp/zomboid/pkszTH/main.jpg)
 
 -> English<br>
+* [Lightning comprehend](https://github.com/pkszZomboid/pkszTH/wiki/1_Top)
 * [StartUp](https://github.com/pkszZomboid/pkszTH/wiki/2_EN_StartUp)
 * [File description](https://github.com/pkszZomboid/pkszTH/wiki/3_EN_File_Detail)
 * [Add-Tips](https://github.com/pkszZomboid/pkszTH/wiki/4_EN_Other_tips)
@@ -12,6 +13,7 @@ Please let me know if you have any questions<br>
 ***
 
 -> 日本語<br>
+* [一瞬で理解する挑戦](https://github.com/pkszZomboid/pkszTH/wiki/1_Top)
 * [はじめに](https://github.com/pkszZomboid/pkszTH/wiki/2_JP_StartUp)
 * [ファイルの説明](https://github.com/pkszZomboid/pkszTH/wiki/3_JP_File_Detail)
 * [その他Tips](https://github.com/pkszZomboid/pkszTH/wiki/4_JP_Other_tips)
