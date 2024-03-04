@@ -1,4 +1,4 @@
-# One Image, Everything get you !?
+# One Image, Everything get
 
 ![](http://www.fmfc.jp/zomboid/pkszTH/oneImage.png)
 
