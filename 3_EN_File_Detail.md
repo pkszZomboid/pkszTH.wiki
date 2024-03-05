@@ -81,11 +81,11 @@ Set up a container item to store your loot. <br>
 Currently, only items that can be added to the inventory are bags, and unfortunately it is not possible to specify items such as wooden boxes. <br>
 * **loadOutSelectCD**<br>
 Specify the loot composition. Please also check "_loadOut" for details<br>
-[ here -> ](https://github.com/pkszZomboid/pkszTH/wiki/3_JP_File_Detail#xxx_loadouttxt)
+[ here -> ](https://github.com/pkszZomboid/pkszTH/wiki/3_EN_File_Detail#xxx_loadouttxt)
 * **cordListSelectCD**<br>
 Sets the coordinate group that will cause this event to occur. <br>
 You can set multiple groups separated by commas<br>
-[ here -> ](https://github.com/pkszZomboid/pkszTH/wiki/3_JP_File_Detail#xxx_cordinatestxt)
+[ here -> ](https://github.com/pkszZomboid/pkszTH/wiki/3_EN_File_Detail#xxx_cordinatestxt)
 * **leaderOutfit**<br>
 Set the outfit of the leader zombie at the coordinate point. (Leader zombie is usually sleeping)<br>
 <br>
