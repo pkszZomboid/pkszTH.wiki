@@ -214,14 +214,13 @@ CDが一致するセットグループの中から１セットがランダムで
 > `Base.Pistol = 1;Base.Bullets9mmBox = 2;Base.Base.9mmClip = 2`<br>
 > `Base.Pistol2 = 1;Base.Bullets45Box = 2;Base.45Clip = 2`<br>
 
-* **loadOutRandomGPCD = [ユニークなセットグループCD]**
-ユニークなセットグループCDを設定します
-グループに登録されたセットアイテムの中から１つが選ばれてバッグに入ります
-
-* **[itemID] = 数量;[itemID] = 数量;[itemID] = 数量;...**
-セットは、セミコロンで区切ります
-以下の例でM-16とマガジン、弾薬のセットが設定され、セットでスポーンします
-Base.AssaultRifle = 1;Base.556Box = 2;Base.556Clip = 2
+* **loadOutRandomGPCD = [ユニークなセットグループCD]**<br>
+ユニークなセットグループCDを設定します<br>
+グループに登録されたセットアイテムの中から１つが選ばれてバッグに入ります<br>
+* **[itemID] = 数量;[itemID] = 数量;[itemID] = 数量;...**<br>
+セットは、セミコロンで区切ります<br>
+以下の例でM-16とマガジン、弾薬のセットが設定され、セットでスポーンします<br>
+Base.AssaultRifle = 1;Base.556Box = 2;Base.556Clip = 2<br>
 
 <br><br>
 ## [xxx]_zedOutfitGrp.txt
