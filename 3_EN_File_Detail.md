@@ -244,13 +244,13 @@ In the example below, a set of M-16, magazine, and ammunition is set and spawned
 Set spawn of zombie outfit group<br>
 The outfit types of one leader zombie and multiple zombies set in "HordeDensity" are determined<br>
 
-> `outfitGrpCD = Mix`
-> `Student = 50`
-> `Young = 50`
-> `DressLong = 100`
-> `DressNormal = 100`
-> `DressShort = 100`
-> `Priest = 0`
+> `outfitGrpCD = Mix`<br>
+> `Student = 50`<br>
+> `Young = 50`<br>
+> `DressLong = 100`<br>
+> `DressNormal = 100`<br>
+> `DressShort = 100`<br>
+> `Priest = 0`<br>
 
 * **outfitGrpCD = [unique name]<br>
 Set up an outfit group CD<br>
