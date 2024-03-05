@@ -11,7 +11,7 @@ _eventMods.txt ファイルが存在しない場合は、_eventMods.txt と、va
 (_eventMods.txtを削除すれば初期状態に戻せるということです)<br>
 新たに追加されたイベントパターンファイルが削除されることはありません<br>
 <br>
-debugモード、pkszTHinit.lua を再読み込みすしても同様に初期化されます<br>
+debugモードで、pkszTHinit.lua を再読み込みすしても同様に初期化されます<br>
 ![](https://www.fmfc.jp/zomboid/pkszTH/admin1.png)
 <br>
 ### イベント編集ツールについて
