@@ -27,7 +27,7 @@ This file will not be installed unless you enable the Treasure Hunt event MOD an
 If it is not displayed, start Zomboid and start the game (just log out now OK)<br>
 <br>
 ### Files
-** Common file **
+**Common file**
 * **_eventMod.txt**<br>
 Configure settings related to the event group to be read.<br>
 The event pattern file for MOD will also be loaded by setting here.<br>
