@@ -1,5 +1,31 @@
 ## Other tips
 
+### Initialize event pattern for in game play 
+
+You can initialize the event by entering the following command with admin
+
+/reloadlua pkszTHinit.lua
+
+All event pattern files will also be reloaded<br>
+If the "_eventMods.txt" file does not exist, "_eventMods.txt" and "vanilla_*.*" are also initialized<br>
+( = Return to the initial state)<br>
+Newly added event pattern files are never deleted<br>
+<br>
+![](https://www.fmfc.jp/zomboid/pkszTH/admin1.png)
+<br>
+Yes, Reload pkszTHinit.lua in debug mode will also initialize it.<br>
+<br><br>
+### Event editing tools
+
+I have no plans to create a detailed usage manual, but there is an event editing tool that I use<br>
+Please copy and use. <br>
+https://docs.google.com/spreadsheets/d/1tBlsMYZ8kftEDBRYVO42dwhsf8mgTPCSeTpGTf9Rz9U/edit?usp=sharing
+<br>(google spreadsheet)
+
+Please ask on discord how to use that.<br>
+<br>
+
+
 ### Each group can share between files
 
 Coordinate groups and loot settings set in vanilla can be used in another event pattern<br>
