@@ -1,5 +1,31 @@
 ## その他のTips
 
+### ゲーム中でイベントパターンを初期化
+
+admin権限で次のコマンドを入力すると、イベントを初期化できます
+
+/reloadlua pkszTHinit.lua
+
+イベントパターンファイルも全て再読み込みされます<br>
+_eventMods.txt ファイルが存在しない場合は、_eventMods.txt と、vanilla_*.* も初期化されます<br>
+(_eventMods.txtを削除すれば初期状態に戻せるということです)<br>
+新たに追加されたイベントパターンファイルが削除されることはありません<br>
+<br>
+debugモード、pkszTHinit.lua を再読み込みすしても同様に初期化されます<br>
+![](https://www.fmfc.jp/zomboid/pkszTH/admin1.png)
+<br>
+### イベント編集ツールについて
+
+細かい使い方のマニュアルを作る予定はありませんが、私が使っているイベント編集ツールがあります<br>
+コピーしてご利用ください。<br>
+https://docs.google.com/spreadsheets/d/1tBlsMYZ8kftEDBRYVO42dwhsf8mgTPCSeTpGTf9Rz9U/edit?usp=sharing
+<br>(google spreadsheet)
+
+使い方は、discordで質問してください<br>
+<br>
+
+
+
 ### 各グループはファイル間で共有できます
 
 vanillaで設定されている座標グループや、戦利品設定を、別のイベントパターンで流用することができます<br>
