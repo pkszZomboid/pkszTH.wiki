@@ -74,6 +74,7 @@ vanilla is "vanilla_event.txt"<br>
 For pkszTH "pkszTH_event.txt"<br>
 <br>
 For example, if you want to add Madax's Melee Weapons, do this<br>
+
 ![](http://www.fmfc.jp/zomboid/pkszTH/folderEx.png)
 
 Madax Weapon -> https://steamcommunity.com/sharedfiles/filedetails/?id=2492565135
