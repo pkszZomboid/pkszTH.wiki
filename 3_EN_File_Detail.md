@@ -102,9 +102,11 @@ Coordinates are randomly selected from the group (cordListSelectCD) specified by
 > `13946,2245,0,1,None,Kept in the stockroom`<br>
 > `13248,1698,1,1,None,Find the president's office`<br>
 
+Write the coordinate data separated by commas as this<br>
+
 * **cordListCD = [unique name]**
 
-Write the coordinate data separated by commas as this<br>
+(...I will write it later)
 <br>
 > X , Y , Z , radius , Outfit , hint
 
