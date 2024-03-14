@@ -160,10 +160,10 @@ They are organized into groups, and you can set two types: <br>
 > `random = random`<br>
 > `randomGP = MilitaryMix`<br>
 
-* **loadOutCD** = [unique name]
-Set a unique loot pattern code
+* **loadOutCD** = [unique name]<br>
+Set a unique loot pattern code<br>
 
-There are four ways to add items:
+**There are four ways to add items:**
 
 * **[itemID] = [quantity]**<br>
 The number of items specified in [Quantity] will always spawn<br>
