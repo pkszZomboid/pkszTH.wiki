@@ -7,6 +7,7 @@
 * [File description](https://github.com/pkszZomboid/pkszTH/wiki/3_EN_File_Detail)
 * [Add-Tips](https://github.com/pkszZomboid/pkszTH/wiki/4_EN_Other_tips)
 * [Sample files](https://github.com/pkszZomboid/pkszTH/wiki/5_sample_event_file)
+* [Unique item generator](https://github.com/pkszZomboid/pkszTH/wiki/6_uniq_item)
 
 I haven't reread it properly, so there may be some parts that aren't explained properly.<br>
 Please let me know if you have any questions<br>
@@ -18,6 +19,7 @@ Please let me know if you have any questions<br>
 * [ファイルの説明](https://github.com/pkszZomboid/pkszTH/wiki/3_JP_File_Detail)
 * [その他Tips](https://github.com/pkszZomboid/pkszTH/wiki/4_JP_Other_tips)
 * [サンプルファイル](https://github.com/pkszZomboid/pkszTH/wiki/5_sample_event_file)
+* [ユニークアイテム自動生成](https://github.com/pkszZomboid/pkszTH/wiki/6_uniq_item)
 
 きちんと読み直していないので、説明が足りていない部分もあるかもしれません。<br>
 意味不明なところがありましたらお知らせください<br>
