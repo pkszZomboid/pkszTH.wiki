@@ -42,12 +42,17 @@ First, check "Administrator converts to epic" in the sandbox options.<br>
 Select "Try EPIC" for unique items<br>
 Items that cannot be unique will be automatically ignored<br>
 <br>
+This feature allows you to uniqueize the same item as many times as you like.<br>
+Ability values are stacked instead of overwritten.<br>
+<br>
 ### SandboxVars Reload
 Reload sandbox configuration.<br>
 No need to restart with multi-server<br>
 You can instantly see your adjustments for sandbox options<br>
 <br>
 ## Sandbox-Option
+![image](https://github.com/pkszZomboid/pkszTH/assets/161173594/35a5166e-dadb-465c-b6eb-6fc456f490a5)
+<br>
 Unique item performance is randomly determined between SpecUm Min and Max<br>
 <br>
 - weapon<br>
