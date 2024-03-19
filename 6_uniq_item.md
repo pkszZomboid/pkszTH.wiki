@@ -1,8 +1,7 @@
 # About "Unique item generator"<br>
 
 ## How to make unique items appear
-To make a unique item appear, in the loadout item,<br>
-Please add<br>
+To make a unique item added, in the _loadout.text item, prepend the following words<br>
 <br>
 epic/<br>
 <br>
