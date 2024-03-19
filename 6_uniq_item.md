@@ -31,7 +31,7 @@ For this, please refer to [item:Base.Katana] in nameList.txt<br>
 ### _history.txt file
 A log of unique items generated will be written here<br>
 You can check the generation progress in this file<br>
-I think it can also be linked with a web application or Discord.<br>
+I think it can also be used in linkage with web apps and Discord.<br>
 <br>
 ## Admin Try Epic Tool
 ![image](https://github.com/pkszZomboid/pkszTH/assets/161173594/76c21b8e-9dd8-49bd-b14f-274f90ca3efc)
