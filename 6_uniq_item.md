@@ -22,7 +22,7 @@ Name pattern can be edited<br>
 A word list will be generated and saved in the USER folder<br>
  -> C:\Users\USER\Zomboid\Lua\pkszEpic\nameList.txt<br>
 <br>
-You can customize the suggested name combinations by editing the list.<br>
+You can customize the name combinations by editing the list.<br>
 If you delete this file, it will be automatically regenerated on next startup.<br>
 You can also use dedicated lists for specific items.<br>
 For this, please refer to [item:Base.Katana] in nameList.txt<br>
