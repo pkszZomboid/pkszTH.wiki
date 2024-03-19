@@ -19,7 +19,7 @@ If a randomly selected item cannot be made unique, it will be ignored. <br>
 ## Edit name pattern
 ### nameList.txt
 Name pattern can be edited<br>
-Names are listed and saved in the USER folder<br>
+A word list will be generated and saved in the USER folder<br>
  -> C:\Users\USER\Zomboid\Lua\pkszEpic\nameList.txt<br>
 <br>
 You can also use dedicated lists for specific items.<br>
