@@ -208,7 +208,7 @@ Set a unique random group code<br>
 
 There are two ways to add items.
 * **[itemID] = [quantity]**<br>
-Spawn [itemID] as many times as [quantity]
+Spawn [itemID] as many times as [quantity]<br>
 Since it does not need to be unique, you can control the probability by setting multiple numbers<br>
 By doing this, you can also variation in quantities<br>
 ---<br>
