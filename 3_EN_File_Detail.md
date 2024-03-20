@@ -104,9 +104,8 @@ Coordinates are randomly selected from the group (cordListSelectCD) specified by
 
 Write the coordinate data separated by commas as this<br>
 
-* **cordListCD = [unique name]**
-
-(...I will write it later)
+* **cordListCD = [unique name]**<br>
+Set a unique name to call this coordinate group
 <br>
 > X , Y , Z , radius , Outfit , hint
 
@@ -135,7 +134,8 @@ Since coordinates inside a building require precision, recommend teleporting in 
 - Please note that if you set the coordinates above water or in the air, the event will not be able to be cleared until the time runs out<br>
 - Increasing the zombie spawn radius near water will result in unkillable zombies spawning above water<br>
 - If you spawn zombies in a small private room with a spawn radius of 1, a very dangerous event will occur (usually the door will be broken first)<br>
-- Currently, there is no function to exclude Safe-Houses, so we avoid houses as much as possible in vanilla coordinate data<br>
+- <s>Currently, there is no function to exclude Safe-Houses, so we avoid houses as much as possible in vanilla coordinate data</s><br>
+- Safehouses are now avoided (24/03/20)<br>
 
 <br><br>
 ## [xxx]_loadOut.txt
