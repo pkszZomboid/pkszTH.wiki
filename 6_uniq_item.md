@@ -75,6 +75,6 @@ If the original performance of the bag is too good, it would be better not to ma
 ## Other notes<br>
 - Hints that appear in sessions where collect unique items will disappear when log out<br>
 - Even if the hint is not displayed, the item's performance will be saved and continue.<br>
-- Unique item information seems to be stored on the client, so I think there is almost no load on the server.<br>
+- This only changes the existing parameters, so no matter how many unique items there are, I think it will have little impact on the server.<br>
 <br><br>
 
