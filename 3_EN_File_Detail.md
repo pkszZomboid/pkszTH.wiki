@@ -175,17 +175,16 @@ One will spawn randomly from all random groups<br>
 One set will spawn at set items from a random set group with matching CDs.
 
 Same items can be duplicated within a group<br>
-<br>
-Unique items can now be set as loot<br>
-Please check here for more details<br>
-https://steamcommunity.com/workshop/filedetails/discussion/3164318897/7204143093508315371/<br>
-
 --<br>
-loadOutCD = boo
+loadOutCD = boo<br>
 random = melee<br>
 random = melee<br>
 --<br>
 With a write like this, you can spawn two random melee weapons<br>
+<br>
+Unique items can now be set as loot<br>
+Please check here for more details<br>
+https://steamcommunity.com/workshop/filedetails/discussion/3164318897/7204143093508315371/<br>
 
 <br><br>
 ## [xxx]_loadOutRandom.txt
