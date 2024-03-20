@@ -14,10 +14,5 @@ https://github.com/pkszZomboid/pkszTH/tree/master/sumpleEvent/onMadax
  L [[Reworked] Madax Weapon Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=2732407704)<br>
 <br>
 <br>
-Example of adding AuthenticZ and Arsenal(26)GunFighter with autoCategory<br>
-https://github.com/pkszZomboid/pkszTH/tree/master/sumpleEvent/autoCategory
-<br>
- L [Authentic Z](https://steamcommunity.com/sharedfiles/filedetails/?id=2335368829)<br>
- L [Arsenal[26] GunFighter Mod [2.0]](https://steamcommunity.com/sharedfiles/filedetails/?id=2297098490)<br>
-<br><br>
+
 I want to add more but I don't have time
