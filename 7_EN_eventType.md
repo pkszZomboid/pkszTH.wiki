@@ -24,18 +24,20 @@ For example, if you set it to "0,0,1", all zombies that appear will run.<br>
 - If "Enable walking speed change" is not checked, the event settings will be ignored and you will revert to the normal sandbox settings speed<br>
 - Even if eventType is not set to Zombie Walk, it will revert to the sandbox setting speed.<br>
 <br>
-I will post a sample of the event settings.
--- = <br>
-eventID = runZombies<br>
-eventDescription = Sighting of a running zombie<br>
-eventNote = I want you to come back alive<br>
-eventType = zombiewalk:1,0,3<br>
-eventTimeout = 180<br>
-HordeDensity = 12<br>
-InventoryItem = Base.Bag_ALICEpack<br>
-loadOutSelectCD = horde<br>
-cordListSelectCD = largeRoom,largeplace<br>
-leaderOutfit = Mix<br>
+Sample of the "zombiewalk" event settings.<br><br>
+
+> -- = <br>
+> eventID = runZombies<br>
+> eventDescription = Sighting of a running zombie<br>
+> eventNote = I want you to come back alive<br>
+> eventType = zombiewalk:1,0,3<br>
+> eventTimeout = 180<br>
+> HordeDensity = 12<br>
+> InventoryItem = Base.Bag_ALICEpack<br>
+> loadOutSelectCD = horde<br>
+> cordListSelectCD = largeRoom,largeplace<br>
+> leaderOutfit = Mix<br>
+
 <br>
 In this event, 12 zombies will spawn, and there will be three times as many running zombies as walking zombies (so an average of 9).<br>
 <br>
