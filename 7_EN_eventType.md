@@ -11,7 +11,7 @@ Entry example<br>
 "zombiewalk"<br>
 This is a fixed phrase.<br>
 <br>
-10,30,5 = Walking , Trotting , running zombies<br>
+10,30,5 = Slow walk , Fast walk, running zombies<br>
 Determine the percentage of each zombie<br>
 <br>
 Figures are calculated using weighted averages<br>
