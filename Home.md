@@ -4,7 +4,8 @@
 -> English<br>
 * [Lightning comprehend](https://github.com/pkszZomboid/pkszTH/wiki/1_Top)
 * [StartUp](https://github.com/pkszZomboid/pkszTH/wiki/2_EN_StartUp)
-* [File description](https://github.com/pkszZomboid/pkszTH/wiki/3_EN_File_Detail)
+* [File description](https://github.com/pkszZomboid/pkszTH/wiki/3_EN_File_Detail)<br>
+* [eventType](https://github.com/pkszZomboid/pkszTH/wiki/7_EN_eventType)
 * [Add-Tips](https://github.com/pkszZomboid/pkszTH/wiki/4_EN_Other_tips)
 * [Sample files](https://github.com/pkszZomboid/pkszTH/wiki/5_sample_event_file)
 * [Unique item generator](https://github.com/pkszZomboid/pkszTH/wiki/6_uniq_item)
