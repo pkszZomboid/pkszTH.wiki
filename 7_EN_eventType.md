@@ -4,8 +4,9 @@ Currently there is only one function, but more will be added in the future.<br>
 <br>
 ## zombiewalk
 Customize the walking speed of zombies that appear in events.<br>
-
-eventType = zombiewalk:10,30,5<br>
+<br>
+Entry example<br>
+**eventType = zombiewalk:10,30,5<br>**
 <br>
 "zombiewalk"<br>
 This is a fixed phrase.<br>
