@@ -47,26 +47,26 @@ This file will be initialized when you restart Zomboid, so make sure to back it 
 **Event pattern files**<br>
 * **[ModHeaderName]_event.txt** ( = vanilla_event.txt )<br>
 Set event pattern<br>
-[-> detail](https://github.com/pkszZomboid/pkszTH/wiki/3_EN_File_Detail#xxx_eventtxt)
+[-> detail](https://github.com/pkszZomboid/pkszTH/wiki/EN_3_File_Detail#xxx_eventtxt)
 * **[ModHeaderName]_cordinates.txt** ( = vanilla_cordinates.txt )<br>
 Define the coordinates that will put the event<br>
 Enter the "X coordinate, Y coordinate, Z coordinate, zombie spawn radius, and coordinate hint" separated by commas<br>
-[-> detail](https://github.com/pkszZomboid/pkszTH/wiki/3_EN_File_Detail#xxx_cordinatestxt)
+[-> detail](https://github.com/pkszZomboid/pkszTH/wiki/EN_3_File_Detail#xxx_cordinatestxt)
 * **[ModHeaderName]_loadOut.txt** ( = vanilla_loadOut.txt )<br>
 Set the loot configuration<br>
 There are two types of loot: those that are always included and those that are randomly included.<br>
-[-> detail](https://github.com/pkszZomboid/pkszTH/wiki/3_EN_File_Detail#xxx_loadouttxt)
+[-> detail](https://github.com/pkszZomboid/pkszTH/wiki/EN_3_File_Detail#xxx_loadouttxt)
 * **[ModHeaderName]_loadOutRandom.txt** ( = vanilla_loadOutRandom.txt )<br>
 Set random items included in the loot<br>
 You can set up groups such as food, melee weapons, medical supplies, etc.<br>
-[-> detail](https://github.com/pkszZomboid/pkszTH/wiki/3_EN_File_Detail#xxx_loadoutrandomtxt)
+[-> detail](https://github.com/pkszZomboid/pkszTH/wiki/EN_3_File_Detail#xxx_loadoutrandomtxt)
 * **[ModHeaderName]_loadOutRandomGP.txt** ( = vanilla_loadOutRandomGP.txt )<br>
 Setup the items you want to spawn as a set products the random items included in the loot.<br>
 For example, if you want to spawn a set of M-16 rifle, M16 magazine, and 5.56mm ammunition, set it here<br>
-[-> detail](https://github.com/pkszZomboid/pkszTH/wiki/3_EN_File_Detail#xxx_loadoutrandomgptxt)
+[-> detail](https://github.com/pkszZomboid/pkszTH/wiki/EN_3_File_Detail#xxx_loadoutrandomgptxt)
 * **[ModHeaderName]_zedOutfitGrp.txt** ( = vanilla_zedOutfitGrp.txt )<br>
 Set the configuration of zombies that appear at treasure hunt coordinates<br>
-[-> detail](https://github.com/pkszZomboid/pkszTH/wiki/3_EN_File_Detail#xxx_zedoutfitgrptxt)
+[-> detail](https://github.com/pkszZomboid/pkszTH/wiki/EN_3_File_Detail#xxx_zedoutfitgrptxt)
 
 <br>
 In the event pattern file, write the header name written in "_eventMod.txt" at the beginning<br>
