@@ -31,7 +31,7 @@ If it is not displayed, start Zomboid and start the game (just log out now OK)<b
 * **_eventMod.txt**<br>
 Configure settings related to the event group to be read.<br>
 The event pattern file for MOD will also be loaded by setting here.<br>
-[-> detail](https://github.com/pkszZomboid/pkszTH/wiki/3_EN_File_Detail#_eventmodtxt)
+[-> detail](https://github.com/pkszZomboid/pkszTH/wiki/EN_3_File_Detail#_eventmodtxt)
 
 * **_history.txt**<br>
 The history of events that occur will be recorded<br>
