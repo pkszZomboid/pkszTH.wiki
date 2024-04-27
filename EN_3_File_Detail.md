@@ -184,7 +184,7 @@ With a write like this, you can spawn two random melee weapons<br>
 <br>
 Unique items can now be set as loot<br>
 Please check here for more details<br>
-https://github.com/pkszZomboid/pkszTH/wiki/6_uniq_item<br>
+https://github.com/pkszZomboid/pkszTH/wiki/EN_6_uniq_item<br>
 
 <br><br>
 ## [xxx]_loadOutRandom.txt
